@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: retail_raw
+    schema: main
+    tables:
+      - name: raw_customers
+        description: "Raw customer records loaded via dbt seed"
+      - name: raw_sales
+        description: "Raw retail sales transactions loaded via dbt seed"

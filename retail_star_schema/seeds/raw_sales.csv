@@ -1,0 +1,6 @@
+sale_id,customer_id,product_sku,order_status,quantity,unit_price,sale_date
+1,101,SKU-10,completed,2,500.00,2026-02-01
+2,102,SKU-20,completed,1,1200.00,2026-02-02
+3,103,SKU-10,refunded,1,500.00,2026-02-03
+4,104,SKU-30,pending,3,300.00,2026-02-04
+5,101,SKU-20,completed,1,1200.00,2026-02-05

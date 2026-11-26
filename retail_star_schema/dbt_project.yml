@@ -1,0 +1,17 @@
+name: 'retail_star_schema'
+version: '1.0.0'
+
+profile: 'retail_star_schema'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+models:
+  retail_star_schema:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
